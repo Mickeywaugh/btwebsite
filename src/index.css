@@ -1,0 +1,122 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Brand primitives */
+    --paper: 216 20% 97%;        /* cool off-white #F5F7FA */
+    --surface: 0 0% 100%;
+    --ink: 222 47% 8%;           /* #0B1220 deep navy-ink */
+    --ink-soft: 220 16% 34%;
+    --ink-faint: 219 12% 52%;
+    --line: 220 16% 88%;
+    --line-dark: 222 30% 18%;
+    --signal: 224 76% 46%;       /* radio blue #1C46D6 */
+    --signal-strong: 224 80% 38%;
+    --signal-tint: 224 76% 95%;
+    --night: 222 47% 8%;
+    --night-raise: 221 40% 12%;
+
+    /* shadcn bridge */
+    --background: var(--paper);
+    --foreground: var(--ink);
+    --card: var(--surface);
+    --card-foreground: var(--ink);
+    --popover: var(--surface);
+    --popover-foreground: var(--ink);
+    --primary: var(--signal);
+    --primary-foreground: 0 0% 100%;
+    --secondary: var(--signal-tint);
+    --secondary-foreground: var(--signal-strong);
+    --muted: 220 16% 92%;
+    --muted-foreground: var(--ink-faint);
+    --accent: var(--signal-tint);
+    --accent-foreground: var(--signal-strong);
+    --destructive: 0 72% 45%;
+    --destructive-foreground: 0 0% 100%;
+    --border: var(--line);
+    --input: var(--line);
+    --ring: var(--signal);
+    --radius: 0.375rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-family: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+  }
+  ::selection {
+    background: hsl(var(--signal));
+    color: white;
+  }
+}
+
+@layer utilities {
+  .font-display {
+    font-family: "Space Grotesk", "IBM Plex Sans", ui-sans-serif, sans-serif;
+  }
+  .font-mono-data {
+    font-family: "IBM Plex Mono", ui-monospace, monospace;
+  }
+  .text-ink-soft { color: hsl(var(--ink-soft)); }
+  .text-ink-faint { color: hsl(var(--ink-faint)); }
+  .bg-paper { background-color: hsl(var(--paper)); }
+  .bg-night { background-color: hsl(var(--night)); }
+  .bg-night-raise { background-color: hsl(var(--night-raise)); }
+  .bg-signal { background-color: hsl(var(--signal)); }
+  .bg-signal-tint { background-color: hsl(var(--signal-tint)); }
+  .text-signal { color: hsl(var(--signal)); }
+  .text-signal-strong { color: hsl(var(--signal-strong)); }
+  .border-line { border-color: hsl(var(--line)); }
+  .border-line-dark { border-color: hsl(var(--line-dark)); }
+}
+
+/* Scroll reveal — content is visible by default; animation only enhances */
+.reveal {
+  opacity: 1;
+  transform: none;
+}
+@supports (interpolate-size: allow-keywords) {
+  /* no-op guard, keeps older engines untouched */
+}
+.js .reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+.js .reveal.is-visible {
+  opacity: 1;
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .js .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Focus visibility */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid hsl(var(--signal));
+  outline-offset: 2px;
+  border-radius: 2px;
+}

@@ -1,0 +1,36 @@
+# Boingtech — Shanghai Boing Information Technology Co., Ltd.
+
+> Vertically integrated RFID tag manufacturer. HF (13.56 MHz) and UHF (RAIN RFID, 860–960 MHz) dry & wet inlays, RFID labels and tickets, washable care labels, hangtags, EAS & special tags, and RFID cards. Capacity: 3 billion tags per year across two plants — Shanghai, China (headquarters, 10,000 m²) and Malaysia. Founded 2009, about 380 employees, customers in more than 30 countries.
+
+## Key facts
+
+- In-house value chain: antenna design & processing (including paper-based antennas), chip bonding, lamination, converting, printing & EPC encoding.
+- Certifications & memberships: ISO 9001, ISO 14001, SMETA 4-pillar, FSC® chain of custody (FSC C204107); member of RAIN RFID and GS1.
+- IC platforms: Impinj Monza (R6-P, M700/M800), NXP UCODE 8/9, Alien Higgs; NXP NTAG 210/213/215/216/213TT, ICODE SLIX2, MIFARE family.
+- Sales contacts: global — tracy.zhang@boingtech.com · China — sky.gao@boingtech.com · Japan — ywatanabe@boingtech.com · USA — ddesmons@boingtech.com · HQ +86 21 5192 5935, info@boingtech.com.
+
+## Sitemap
+
+- Home: https://www.boingtech.com/
+- Products: https://www.boingtech.com/products/
+  - UHF dry inlay: https://www.boingtech.com/products/uhf-dry-inlay/
+  - UHF wet inlay: https://www.boingtech.com/products/uhf-wet-inlay/
+  - HF / NFC inlay: https://www.boingtech.com/products/hf-nfc-inlay/
+  - RFID label & ticket: https://www.boingtech.com/products/rfid-label-ticket/
+  - RFID care label (washable): https://www.boingtech.com/products/rfid-care-label/
+  - RFID hangtag: https://www.boingtech.com/products/rfid-hangtag/
+  - Special & EAS tags: https://www.boingtech.com/products/special-eas-tags/
+  - RFID card: https://www.boingtech.com/products/rfid-card/
+- Applications: https://www.boingtech.com/applications/
+  - Retail & apparel: https://www.boingtech.com/applications/retail-apparel/
+  - Logistics & supply chain: https://www.boingtech.com/applications/logistics/
+  - Library & media: https://www.boingtech.com/applications/library/
+  - Luxury & jewelry: https://www.boingtech.com/applications/luxury-jewelry/
+  - FMCG & beauty: https://www.boingtech.com/applications/fmcg-beauty/
+  - Ticketing & access: https://www.boingtech.com/applications/ticketing-access/
+- Manufacturing (Shanghai & Malaysia plants): https://www.boingtech.com/manufacturing/
+- Quality & certifications: https://www.boingtech.com/quality/
+- Company history: https://www.boingtech.com/company/
+- Newsroom: https://www.boingtech.com/newsroom/
+- RFID FAQ (HF vs UHF, chips, ordering, lead times): https://www.boingtech.com/faq/
+- Contact & sales offices: https://www.boingtech.com/contact/
