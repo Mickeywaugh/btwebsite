@@ -39,6 +39,12 @@ export default function ProductsHub() {
                 Ask an engineer
               </Link>
               <Link
+                to="/stock/"
+                className="rounded-sm border border-line px-5 py-2.5 text-sm font-semibold text-ink-soft transition-colors hover:border-signal hover:text-signal"
+              >
+                References in stock
+              </Link>
+              <Link
                 to="/faq/"
                 className="rounded-sm border border-line px-5 py-2.5 text-sm font-semibold text-ink-soft transition-colors hover:border-signal hover:text-signal"
               >

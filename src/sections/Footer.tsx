@@ -9,6 +9,7 @@ const COLS = [
       { label: 'HF / NFC inlay', to: '/products/hf-nfc-inlay/' },
       { label: 'Care label', to: '/products/rfid-care-label/' },
       { label: 'Hangtag', to: '/products/rfid-hangtag/' },
+      { label: 'Stock references', to: '/stock/' },
       { label: 'All products', to: '/products/' },
     ],
   },

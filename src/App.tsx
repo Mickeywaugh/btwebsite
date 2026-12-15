@@ -3,6 +3,7 @@ import ScrollToTop from '@/components/ScrollToTop'
 import Home from './pages/Home'
 import ProductsHub from './pages/ProductsHub'
 import ProductPage from './pages/ProductPage'
+import StockPage from './pages/StockPage'
 import ApplicationsHub from './pages/ApplicationsHub'
 import ApplicationPage from './pages/ApplicationPage'
 import ManufacturingPage from './pages/ManufacturingPage'
@@ -21,6 +22,7 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/products" element={<ProductsHub />} />
         <Route path="/products/:slug" element={<ProductPage />} />
+        <Route path="/stock" element={<StockPage />} />
         <Route path="/applications" element={<ApplicationsHub />} />
         <Route path="/applications/:slug" element={<ApplicationPage />} />
         <Route path="/manufacturing" element={<ManufacturingPage />} />

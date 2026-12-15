@@ -21,6 +21,7 @@
   - RFID hangtag: https://www.boingtech.com/products/rfid-hangtag/
   - Special & EAS tags: https://www.boingtech.com/products/special-eas-tags/
   - RFID card: https://www.boingtech.com/products/rfid-card/
+- Label stock (live availability, filter by chip/tech/size, datasheets): https://www.boingtech.com/stock/
 - Applications: https://www.boingtech.com/applications/
   - Retail & apparel: https://www.boingtech.com/applications/retail-apparel/
   - Logistics & supply chain: https://www.boingtech.com/applications/logistics/

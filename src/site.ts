@@ -21,6 +21,7 @@ const MANUFACTURER = 'Shanghai Boing Information Technology Co., Ltd.'
 const TOP_LEVEL: RouteMeta[] = [
   { path: '/', title: 'Boingtech — RFID Inlays, Labels & Tags', description: 'Boingtech is a vertically integrated RFID tag manufacturer — HF & UHF inlays, labels, care labels, hangtags and cards. 3 billion tags a year from Shanghai and Malaysia.' },
   { path: '/products/', title: 'RFID Products — UHF & HF Inlays, Labels, Care Labels, Hangtags | Boingtech', description: 'Explore Boingtech RFID products: UHF and HF dry & wet inlays, RFID labels and tickets, washable care labels, hangtags, EAS and special tags, RFID cards.' },
+  { path: '/stock/', title: 'Label Stock Available for Short Delivery | Boingtech', description: 'Live availability of finished Boingtech RFID labels: filter by chipset family, technology and size, with product datasheets and quantities combined across production batches.' },
   { path: '/applications/', title: 'RFID Applications — Retail, Logistics, Library, Luxury, FMCG | Boingtech', description: 'Boingtech RFID tags at work: retail & apparel, logistics & supply chain, library & media, luxury & jewelry, FMCG & beauty, ticketing & access.' },
   { path: '/manufacturing/', title: 'Manufacturing — Shanghai & Malaysia Plants | Boingtech', description: 'Two Boingtech plants, 3 billion tags a year: antenna processing, inlay manufacture, lamination and converting in-house in Shanghai and Malaysia.' },
   { path: '/quality/', title: 'Quality & Certifications — ISO 9001, RAIN RFID, FSC | Boingtech', description: 'Boingtech quality system and certifications: ISO 9001, ISO 14001, RAIN RFID and GS1 membership, SMETA 4-pillar, FSC chain of custody.' },
@@ -86,10 +87,11 @@ const applicationRoutes: RouteMeta[] = APPLICATIONS.map((a) => ({
 }))
 
 export const ROUTES: RouteMeta[] = [
-  TOP_LEVEL[0],
-  TOP_LEVEL[1],
+  TOP_LEVEL[0], // home
+  TOP_LEVEL[1], // products hub
   ...productRoutes,
-  TOP_LEVEL[2],
+  TOP_LEVEL[2], // stock
+  TOP_LEVEL[3], // applications hub
   ...applicationRoutes,
-  ...TOP_LEVEL.slice(3),
+  ...TOP_LEVEL.slice(4), // manufacturing, quality, company, newsroom, faq, contact
 ]
