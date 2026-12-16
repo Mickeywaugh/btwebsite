@@ -15,8 +15,8 @@ const PLANTS = [
     role: 'Headquarters & main plant',
     detail:
       'Sanzao Industrial Park, Pudong. 10,000 m² housing antenna processing, inlay and label manufacturing, lamination and card production.',
-    img: '/img/m-line.jpg',
-    alt: 'Chip bonding line on the Boingtech production floor',
+    img: '/img/m-operator-line.jpg',
+    alt: 'Operator running a Boingtech converting and laminating line',
   },
   {
     name: 'Malaysia',
@@ -55,13 +55,13 @@ export function ManufacturingBody() {
 
         <figure className="reveal relative mt-6 overflow-hidden rounded-md border border-line-dark">
           <img
-            src="/img/m-diecut.jpg"
-            alt="Die-cutting UHF inlays on a Boingtech production line"
+            src="/img/m-diecut2.jpg"
+            alt="Die-cutting RFID labels on a magnetic cylinder at Boingtech"
             loading="lazy"
             className="h-64 w-full object-cover sm:h-96"
           />
           <figcaption className="absolute bottom-3 left-3 rounded-sm bg-night/85 px-3 py-1.5 font-mono-data text-[11px] tracking-[0.14em] text-white">
-            DIE-CUTTING UHF INLAYS — BOINGTECH PRODUCTION LINE
+            DIE-CUTTING RFID LABELS — BOINGTECH PRODUCTION LINE
           </figcaption>
         </figure>
 

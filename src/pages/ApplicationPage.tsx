@@ -50,6 +50,15 @@ export default function ApplicationPage() {
             </div>
           </div>
 
+          {app.figure && (
+            <figure className="reveal relative mt-12 overflow-hidden rounded-md border border-line">
+              <img src={app.figure.img} alt={app.figure.alt} loading="lazy" className="h-72 w-full object-cover sm:h-96" />
+              <figcaption className="absolute bottom-3 left-3 rounded-sm bg-night/85 px-3 py-1.5 font-mono-data text-[11px] tracking-[0.14em] text-white uppercase">
+                {app.figure.caption}
+              </figcaption>
+            </figure>
+          )}
+
           <div className="mt-12 grid grid-cols-1 gap-12 lg:grid-cols-5">
             <div className="lg:col-span-2">
               <h2 className="reveal font-mono-data text-xs tracking-[0.22em] text-signal uppercase">What programs get</h2>

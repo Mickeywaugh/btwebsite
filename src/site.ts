@@ -22,7 +22,7 @@ const TOP_LEVEL: RouteMeta[] = [
   { path: '/', title: 'Boingtech — RFID Inlays, Labels & Tags', description: 'Boingtech is a vertically integrated RFID tag manufacturer — HF & UHF inlays, labels, care labels, hangtags and cards. 3 billion tags a year from Shanghai and Malaysia.' },
   { path: '/products/', title: 'RFID Products — UHF & HF Inlays, Labels, Care Labels, Hangtags | Boingtech', description: 'Explore Boingtech RFID products: UHF and HF dry & wet inlays, RFID labels and tickets, washable care labels, hangtags, EAS and special tags, RFID cards.' },
   { path: '/stock/', title: 'Label Stock Available for Short Delivery | Boingtech', description: 'Live availability of finished Boingtech RFID labels: filter by chipset family, technology and size, with product datasheets and quantities combined across production batches.' },
-  { path: '/applications/', title: 'RFID Applications — Retail, Logistics, Library, Luxury, FMCG | Boingtech', description: 'Boingtech RFID tags at work: retail & apparel, logistics & supply chain, library & media, luxury & jewelry, FMCG & beauty, ticketing & access.' },
+  { path: '/applications/', title: 'RFID Applications — Retail, Logistics, Library, Luxury, FMCG | Boingtech', description: 'Boingtech RFID tags at work: retail & apparel, logistics & supply chain, library & media, luxury & jewelry, FMCG & food, beauty & cosmetics, ticketing & access.' },
   { path: '/manufacturing/', title: 'Manufacturing — Shanghai & Malaysia Plants | Boingtech', description: 'Two Boingtech plants, 3 billion tags a year: antenna processing, inlay manufacture, lamination and converting in-house in Shanghai and Malaysia.' },
   { path: '/quality/', title: 'Quality & Certifications — ISO 9001, RAIN RFID, FSC | Boingtech', description: 'Boingtech quality system and certifications: ISO 9001, ISO 14001, RAIN RFID and GS1 membership, SMETA 4-pillar, FSC chain of custody.' },
   { path: '/company/', title: 'About Boingtech — RFID Manufacturer since 2009', description: 'Boingtech (Shanghai Boing Information Technology) has manufactured RFID inlays, labels and tags since 2009 — 380 people, 2 plants, 30+ countries.' },
@@ -60,7 +60,8 @@ const APPLICATION_TITLES: Record<string, string> = {
   logistics: 'RFID for Logistics & Supply Chain — Carton to Pallet | Boingtech',
   library: 'RFID for Libraries — ISO 15693 Labels, Self-Checkout | Boingtech',
   'luxury-jewelry': 'RFID & NFC for Luxury & Jewelry — Authentication | Boingtech',
-  'fmcg-beauty': 'RFID for FMCG & Beauty — Smart Labels & Seals | Boingtech',
+  fmcg: 'RFID for FMCG & Food — Smart Labels, Microwave-Safe | Boingtech',
+  'beauty-cosmetics': 'RFID & NFC for Beauty & Cosmetics — Tamper-Evident | Boingtech',
   'ticketing-access': 'RFID Ticketing & Access — Tickets, Cards, Credentials | Boingtech',
 }
 

@@ -44,8 +44,8 @@ export default function QualityPage() {
         kicker="Quality & certifications"
         title="Quality is a system, not a checkpoint"
         intro="Global RFID programs fail on consistency, not on demos. Boingtech runs one documented process across both plants — and carries the certifications your compliance team will ask for."
-        img="/img/m-qc.jpg"
-        alt="Quality control at a Boingtech production line"
+        img="/img/m-qc-inspection.jpg"
+        alt="Camera inspection and RF test at a Boingtech verification station"
       />
 
       <section className="bg-paper">
@@ -75,12 +75,20 @@ export default function QualityPage() {
                 Certificates and audit reports are shared under NDA during program qualification.
               </p>
             </div>
-            <figure className="reveal overflow-hidden rounded-md border border-line">
-              <img src="/img/m-diecut.jpg" alt="Die-cutting UHF inlays on a Boingtech production line" loading="lazy" className="h-72 w-full object-cover sm:h-96" />
-              <figcaption className="bg-white px-4 py-2.5 font-mono-data text-[11px] tracking-[0.14em] text-ink-faint uppercase">
-                Die-cutting UHF inlays — Boingtech production line
-              </figcaption>
-            </figure>
+            <div className="space-y-6">
+              <figure className="reveal overflow-hidden rounded-md border border-line">
+                <img src="/img/m-encoding.jpg" alt="Inkjet encoding of UHF inlays at Boingtech" loading="lazy" className="h-64 w-full object-cover sm:h-80" />
+                <figcaption className="bg-white px-4 py-2.5 font-mono-data text-[11px] tracking-[0.14em] text-ink-faint uppercase">
+                  Inkjet encoding and verification — Boingtech personalization line
+                </figcaption>
+              </figure>
+              <figure className="reveal overflow-hidden rounded-md border border-line">
+                <img src="/img/m-qc-muhlbauer.jpg" alt="Operator running a Mühlbauer conversion line at Boingtech" loading="lazy" className="h-64 w-full object-cover sm:h-80" />
+                <figcaption className="bg-white px-4 py-2.5 font-mono-data text-[11px] tracking-[0.14em] text-ink-faint uppercase">
+                  Operator supervision — Mühlbauer converting line
+                </figcaption>
+              </figure>
+            </div>
           </div>
         </div>
       </section>

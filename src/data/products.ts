@@ -87,7 +87,8 @@ export const PRODUCTS: Product[] = [
     ],
     applications: [
       { slug: 'logistics', name: 'Logistics & Supply Chain' },
-      { slug: 'fmcg-beauty', name: 'FMCG & Beauty' },
+      { slug: 'fmcg', name: 'FMCG & Food' },
+      { slug: 'beauty-cosmetics', name: 'Beauty & Cosmetics' },
     ],
     faq: [
       {
@@ -166,7 +167,8 @@ export const PRODUCTS: Product[] = [
       'Dual-plant production for global programs',
     ],
     applications: [
-      { slug: 'fmcg-beauty', name: 'FMCG & Beauty' },
+      { slug: 'fmcg', name: 'FMCG & Food' },
+      { slug: 'beauty-cosmetics', name: 'Beauty & Cosmetics' },
       { slug: 'logistics', name: 'Logistics & Supply Chain' },
       { slug: 'ticketing-access', name: 'Ticketing & Access' },
     ],
@@ -183,8 +185,8 @@ export const PRODUCTS: Product[] = [
     freq: 'UHF · washable',
     freqLabel: 'Satin & nylon · sewn-in',
     cardDesc: 'Satin and nylon care labels with the inlay embedded inside — survives washing, reads through the garment lifecycle.',
-    img: '/img/p-care-label.jpg',
-    alt: 'Boingtech black satin care label with UHF antenna',
+    img: '/img/p-care-label-jeans.jpg',
+    alt: 'Boingtech UHF care label sewn into a jeans waistband',
     headline: 'Care labels that survive the laundry — and still read',
     intro:
       'Boingtech embeds the UHF inlay inside satin or nylon care labels: the tag carries legal care information and the RFID identity in one sewn-in component. Built to survive domestic and industrial washing cycles, it tracks the garment from factory to store to end-of-life sorting — a favorite of apparel brands and rental/workwear operators.',
@@ -215,8 +217,8 @@ export const PRODUCTS: Product[] = [
     freq: 'UHF',
     freqLabel: 'Brand-ready · FSC® paper option',
     cardDesc: 'Brand-ready hangtags with integrated inlay — your graphics, our antenna. The standard for apparel retail programs.',
-    img: '/img/p-hangtag.jpg',
-    alt: 'Boingtech RFID hangtags',
+    img: '/img/p-hangtag-jeans.jpg',
+    alt: 'Boingtech RFID hangtags on stacked denim jeans',
     headline: 'The apparel industry’s favorite RFID format',
     intro:
       'The hangtag is where apparel RFID started, and still where most programs run. Boingtech produces hangtags with the inlay integrated between layers of your chosen card stock — offset printed with your graphics, encoded and verified, FSC®-certified paper available. Your designers see a hangtag; your supply chain sees a data carrier.',
@@ -247,8 +249,8 @@ export const PRODUCTS: Product[] = [
     freq: 'HF · UHF · EAS',
     freqLabel: 'On-metal · tamper-evident · dual-tech',
     cardDesc: 'EAS hardtags, on-metal labels and tamper-evident constructions for assets, cosmetics, wine & spirits and luxury goods.',
-    img: '/img/p-special.jpg',
-    alt: 'Boingtech EAS hardtags',
+    img: '/img/p-eas-hand.jpg',
+    alt: 'Boingtech dual-technology EAS + RFID hardtag',
     headline: 'When a standard inlay is not enough',
     intro:
       'Some problems need special constructions: metal surfaces that detune antennas, high-value goods that need tamper evidence, loss prevention that combines EAS and RFID in a single hardtag. Boingtech engineers these products in-house — from on-metal foam constructions to dual-technology EAS+RFID hardtags for apparel and cosmetics.',
@@ -268,7 +270,8 @@ export const PRODUCTS: Product[] = [
     applications: [
       { slug: 'retail-apparel', name: 'Retail & Apparel' },
       { slug: 'luxury-jewelry', name: 'Luxury & Jewelry' },
-      { slug: 'fmcg-beauty', name: 'FMCG & Beauty' },
+      { slug: 'fmcg', name: 'FMCG & Food' },
+      { slug: 'beauty-cosmetics', name: 'Beauty & Cosmetics' },
     ],
     faq: [
       {

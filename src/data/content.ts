@@ -65,7 +65,7 @@ export const FAQ: { q: string; a: string }[] = [
   },
   {
     q: 'Which industries does Boingtech serve?',
-    a: 'Retail & apparel, logistics & supply chain, libraries & media, luxury & jewelry, FMCG & beauty, and ticketing & access — with customers in more than 30 countries.',
+    a: 'Retail & apparel, logistics & supply chain, libraries & media, luxury & jewelry, FMCG & food, beauty & cosmetics, and ticketing & access — with customers in more than 30 countries.',
   },
   {
     q: 'How do I get a quotation?',

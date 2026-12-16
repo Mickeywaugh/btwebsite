@@ -20,7 +20,7 @@ const ORG_JSONLD = {
   '@type': 'Organization',
   name: 'Boingtech — Shanghai Boing Information Technology Co., Ltd.',
   url: SITE.domain,
-  logo: `${SITE.domain}/img/btlogo.svg`,
+  logo: `${SITE.domain}/img/logo.jpg`,
   foundingDate: '2009',
   numberOfEmployees: 380,
   address: {

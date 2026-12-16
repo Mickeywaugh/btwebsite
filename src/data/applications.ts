@@ -9,6 +9,7 @@ export interface Application {
   solution: string
   products: { slug: string; name: string }[]
   points: string[]
+  figure?: { img: string; alt: string; caption: string }
 }
 
 export const APPLICATIONS: Application[] = [
@@ -16,8 +17,8 @@ export const APPLICATIONS: Application[] = [
     slug: 'retail-apparel',
     name: 'Retail & Apparel',
     cardDesc: 'Hangtags and care labels that cut full-store inventory from days to hours.',
-    img: '/img/a-retail.jpg',
-    alt: 'Garments on hangers with a Boingtech RFID hangtag',
+    img: '/img/a-retail-reader.jpg',
+    alt: 'Handheld UHF reader counting Boingtech-tagged jeans in a stockroom',
     headline: 'Item-level RFID for retail: from source to store',
     problem:
       'Retailers lose sales to phantom stock: systems say it is in store, the shelf says otherwise. Manual counts are slow, error-prone and immediately out of date.',
@@ -34,6 +35,11 @@ export const APPLICATIONS: Application[] = [
       'FSC® paper hangtags for sustainability commitments',
       'Boxed by store/size/color for distribution-center automation',
     ],
+    figure: {
+      img: '/img/a-retail-checkout.jpg',
+      alt: 'RFID self-checkout reading Boingtech-tagged garments',
+      caption: 'RFID self-checkout — the whole basket read in one pass',
+    },
   },
   {
     slug: 'logistics',
@@ -62,8 +68,8 @@ export const APPLICATIONS: Application[] = [
     slug: 'library',
     name: 'Library & Media',
     cardDesc: 'HF labels combining circulation, security and self-checkout in one tag.',
-    img: '/img/a-library.jpg',
-    alt: 'Library visitor carrying books',
+    img: '/img/a-library-dvd.jpg',
+    alt: 'Boingtech round HF inlay applied to a DVD',
     headline: 'One tag for circulation, security and self-checkout',
     problem:
       'Libraries juggle barcodes for circulation, strips for security and staff time for everything — while patrons queue.',
@@ -104,26 +110,49 @@ export const APPLICATIONS: Application[] = [
     ],
   },
   {
-    slug: 'fmcg-beauty',
-    name: 'FMCG & Beauty',
-    cardDesc: 'RFID-enhanced versions of your existing label formats — tamper-evident options.',
-    img: '/img/a-fmcg.jpg',
-    alt: 'Anti-fake RFID seal on a cosmetics bottle',
+    slug: 'fmcg',
+    name: 'FMCG & Food',
+    cardDesc: 'Microwave-safe and compliance-ready RFID labels for food and consumer goods.',
+    img: '/img/a-fmcg-microwave.jpg',
+    alt: 'Boingtech UHF microwave-safe label on a fresh food tray',
     headline: 'Your current label, upgraded with RFID',
     problem:
-      'FMCG brands face gray-market diversion, counterfeiting and retail compliance demands — without changing the packaging lines that run at full speed.',
+      'FMCG brands face gray-market diversion, counterfeiting, food-waste pressure and retail compliance mandates — without changing the packaging lines that run at full speed.',
     solution:
-      'Boingtech builds the RFID inlay into your existing label construction: same supplier flow, same applicators. Tamper-evident seals protect bottles and jars; UHF labels feed retail compliance and inventory programs.',
+      'Boingtech builds the RFID inlay into your existing label construction: same supplier flow, same applicators. UHF labels feed retail compliance, inventory and expiry-management programs — including microwave-safe constructions for fresh and ready-meal packaging.',
     products: [
       { slug: 'rfid-label-ticket', name: 'RFID Label' },
       { slug: 'uhf-wet-inlay', name: 'UHF Wet Inlay' },
-      { slug: 'special-eas-tags', name: 'Tamper-evident Seal' },
+      { slug: 'special-eas-tags', name: 'Microwave-safe & Special Tags' },
     ],
     points: [
       'Drop-in label constructions for existing packaging lines',
-      'Tamper-evident wine, spirits and cosmetics seals',
+      'Microwave-safe UHF labels for fresh and ready-meal trays',
       'Retail-compliance (Mandate) experience at scale',
       'FSC® and paper-antenna options for ESG goals',
+    ],
+  },
+  {
+    slug: 'beauty-cosmetics',
+    name: 'Beauty & Cosmetics',
+    cardDesc: 'Tamper-evident seals and NFC authentication that protect beauty brands.',
+    img: '/img/a-fmcg.jpg',
+    alt: 'Boingtech RFID label applied to a consumer product',
+    headline: 'Protect the brand behind the bottle',
+    problem:
+      'Beauty is one of the most counterfeited and diverted categories in retail. Premium packaging leaves no room for visible technology, yet brands need authentication, traceability and retail compliance at item level.',
+    solution:
+      'Boingtech tamper-evident seals and discreet NFC labels authenticate each bottle, jar or palette from factory to shelf. A consumer taps with a phone to verify; your retail partners inventory the counter in minutes.',
+    products: [
+      { slug: 'hf-nfc-inlay', name: 'HF / NFC Inlay' },
+      { slug: 'special-eas-tags', name: 'Tamper-evident Seal' },
+      { slug: 'rfid-label-ticket', name: 'RFID Label' },
+    ],
+    points: [
+      'Tamper-evident seals that break on first opening',
+      'NFC consumer authentication without an app',
+      'Small-format labels for jars, bottles and palettes',
+      'Retail-compliance labeling for beauty chains and e-commerce',
     ],
   },
   {

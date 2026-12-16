@@ -66,8 +66,8 @@ export default function StockPage() {
         intro={`${meta.references} finished RFID label references in stock right now — ${fmt(
           meta.totalQty
         )} pieces across UHF and HF/NFC. Filter by technology, chip family or size, download the datasheet, and request a quotation.`}
-        img="/img/p-uhf-wet.jpg"
-        alt="Inlay web and roll on a Boingtech production line"
+        img="/img/stock-antenna-web.jpg"
+        alt="UHF antenna web running through a Boingtech production line"
       />
 
       <section className="bg-paper">
