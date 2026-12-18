@@ -43,7 +43,7 @@ export default function Footer() {
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-5">
           <div className="lg:col-span-2">
             <Link to="/" className="inline-flex items-center rounded-sm bg-white px-3 py-2" aria-label="Boingtech home">
-              <img src="/img/logo.jpg" alt="Boingtech" className="h-7 w-auto" />
+              <img src="/img/btlogo.svg" alt="Boingtech" className="h-7 w-auto" />
             </Link>
             <p className="mt-4 max-w-sm text-sm leading-relaxed text-white/60">
               Shanghai Boing Information Technology Co., Ltd. — vertically integrated RFID tag
